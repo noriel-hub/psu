@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: gharam-balls-corner
+    runtime: static
+    staticPublishPath: .
+    buildCommand: echo "static site, nothing to build"

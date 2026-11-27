@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gharam Balls Corner — Freshly made chocolate gharam balls in Brookes Point, Palawan</title>
+  <meta name="description" content="Order fresh, affordable gharam balls in Mango, Ube, Oreo, Matcha and Choco. Pick-up or delivery in Brookes Point, Palawan. ₱10 each, ₱55 per box of 6, ₱100 per box of 12.">
+  <meta name="theme-color" content="#3b1d12">
+  <meta property="og:title" content="Gharam Balls Corner">
+  <meta property="og:description" content="Little bites. Big happiness. Order freshly made gharam balls online.">
+  <meta property="og:image" content="assets/img/banner.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#menu">Skip to the menu</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Gharam Balls Corner, home">
+        <img src="assets/img/favicon.png" alt="" width="44" height="44">
+        <span>Gharam Balls Corner</span>
+      </a>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#menu">Menu</a>
+        <a href="#promos">Promos</a>
+        <a href="#how">How to order</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-btn" id="openCart" type="button" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 2v2h2l3.6 7.6-1.4 2.4A2 2 0 0 0 9 17h11v-2H9.4l1.1-2H18a2 2 0 0 0 1.7-1l3-5.4A1 1 0 0 0 22 5H6.2l-.9-3H3Z"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME / LANDING -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Little bites.<br>Big happiness.</h1>
+          <p class="lead">Freshly made chocolate gharam balls in five flavors, at prices students and families can afford. Order online and choose pick-up or delivery.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#menu">Order now</a>
+            <a class="btn btn-ghost" href="#how">How it works</a>
+          </div>
+          <ul class="price-strip" aria-label="Prices">
+            <li><strong>₱10</strong> each</li>
+            <li><strong>₱55</strong> box of 6</li>
+            <li><strong>₱100</strong> box of 12</li>
+          </ul>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/img/banner.jpg" alt="Gharam Balls Corner banner showing bowls of Mango, Ube, Oreo, Matcha and Choco gharam balls" width="1200" height="800">
+        </figure>
+      </div>
+      <svg class="drip" viewBox="0 0 1200 80" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 0 H1200 V14 H1150 C1150 47 1148 72 1137 80 C1126 72 1124 47 1124 14 H1091 C1091 27 1089 32 1080 40 C1071 32 1069 27 1069 14 H1016 C1016 33 1014 44 1005 52 C996 44 994 33 994 14 H962 C962 47 960 72 951 80 C942 72 940 47 940 14 H884 C884 33 882 44 873 52 C864 44 862 33 862 14 H827 C827 27 825 32 809 40 C793 32 791 27 791 14 H725 C725 33 723 44 714 52 C705 44 703 33 703 14 H633 C633 47 631 72 622 80 C613 72 611 47 611 14 H578 C578 27 576 32 565 40 C554 32 552 27 552 14 H487 C487 40 485 58 474 66 C463 58 461 40 461 14 H405 C405 27 403 32 392 40 C381 32 379 27 379 14 H313 C313 33 311 44 298 52 C285 44 283 33 283 14 H247 C247 40 245 58 234 66 C223 58 221 40 221 14 H185 C185 27 183 32 174 40 C165 32 163 27 163 14 H94 C94 47 92 72 81 80 C70 72 68 47 68 14 H0 Z"/></svg>
+    </section>
+
+    <!-- PRODUCT CATALOG -->
+    <section class="section" id="menu" aria-labelledby="menuTitle">
+      <div class="wrap">
+        <h2 id="menuTitle">Pick your flavor</h2>
+        <p class="section-note">Same price for every flavor. Choose a size, then add it to your cart. Want a mixed box? Add a note at checkout.</p>
+        <div class="grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- PROMOTIONS -->
+    <section class="section alt" id="promos" aria-labelledby="promoTitle">
+      <div class="wrap">
+        <h2 id="promoTitle">Promos and bundles</h2>
+        <div class="promo-grid">
+          <article class="promo">
+            <h3>Box deals</h3>
+            <p>Buy by the box and pay less than buying piece by piece.</p>
+            <ul class="deal-list" id="dealList"></ul>
+          </article>
+          <article class="promo">
+            <h3>Party and bulk orders</h3>
+            <p>Birthdays, class events, office treats or school fairs: send us your flavors and quantity on Messenger and we will give you a quote.</p>
+            <a class="btn btn-small" href="#contact">Ask for a quote</a>
+          </article>
+          <article class="promo">
+            <h3>Flavor announcements</h3>
+            <p>New flavors, discounts and short videos of how we make and pack our gharam balls are posted on our Facebook page first.</p>
+            <a class="btn btn-small" id="fbPromo" href="#" target="_blank" rel="noopener">Visit our Facebook page</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO ORDER / PAYMENT / DELIVERY -->
+    <section class="section" id="how" aria-labelledby="howTitle">
+      <div class="wrap">
+        <h2 id="howTitle">How to order</h2>
+        <ol class="steps">
+          <li><strong>Choose</strong> your flavors and sizes in the menu and add them to your cart.</li>
+          <li><strong>Check out</strong> with your name, contact number, pick-up or delivery, and payment method.</li>
+          <li><strong>Send your order</strong> to us on Messenger. One tap copies your order and opens the chat.</li>
+          <li><strong>We confirm</strong> the total, the delivery fee if any, and the time. Your order is final once we confirm.</li>
+        </ol>
+
+        <div class="info-grid">
+          <article class="info">
+            <h3>Payment options</h3>
+            <ul>
+              <li>Cash when you pick up or when it is delivered</li>
+              <li>GCash: <span data-shop="gcash"></span></li>
+            </ul>
+            <p class="small">For GCash, send your payment screenshot on Messenger so we can confirm it.</p>
+          </article>
+          <article class="info">
+            <h3>Delivery and pick-up</h3>
+            <ul>
+              <li>Delivery area: <span data-shop="areas"></span></li>
+              <li>Pick-up: <span data-shop="address"></span></li>
+              <li>Hours: <span data-shop="hours"></span></li>
+            </ul>
+            <p class="small" data-shop="lead"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section alt" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about">
+        <div class="about-logo">
+          <img src="assets/img/logo.png" alt="Gharam Balls Corner logo: a bowl of chocolate gharam balls with chocolate drips" width="816" height="570" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h2 id="aboutTitle">About Gharam Balls Corner</h2>
+          <p>Gharam Balls Corner is an online food business that sells delicious, affordable and freshly made gharam balls. Customers order through our Facebook page and choose between delivery or pick-up. We serve students, teachers, young adults, families and anyone who loves a sweet snack.</p>
+          <div class="vm">
+            <div>
+              <h3>Vision</h3>
+              <p>To become a trusted and popular online seller of delicious and affordable gharam balls.</p>
+            </div>
+            <div>
+              <h3>Mission</h3>
+              <p>To provide fresh, delicious, affordable and quality gharam balls through convenient online ordering.</p>
+            </div>
+          </div>
+          <h3>Why customers choose us</h3>
+          <ul class="why">
+            <li>Affordable prices</li>
+            <li>Freshly made</li>
+            <li>Five flavors</li>
+            <li>Attractive packaging</li>
+            <li>Easy ordering</li>
+            <li>Friendly service</li>
+          </ul>
+          <p class="small team">Made by <span id="teamList"></span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews" aria-labelledby="revTitle">
+      <div class="wrap">
+        <h2 id="revTitle">Customer feedback</h2>
+        <div class="reviews" id="reviewList"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section alt" id="faq" aria-labelledby="faqTitle">
+      <div class="wrap narrow">
+        <h2 id="faqTitle">Questions we get a lot</h2>
+        <details><summary>How do I place an order?</summary><p>Add items to your cart, press Checkout, fill in your details, then send the order to us on Messenger. We reply to confirm.</p></details>
+        <details><summary>Can I order a box with mixed flavors?</summary><p>Yes. Add a Box of 6 or Box of 12 to your cart and write the flavors you want in the notes at checkout.</p></details>
+        <details><summary>How much is delivery?</summary><p>Delivery depends on your location in our delivery area. We confirm the fee with you on Messenger before you pay.</p></details>
+        <details><summary>How do I pay?</summary><p>You can pay cash on pick-up or delivery, or send payment by GCash.</p></details>
+        <details><summary>Do you accept big orders for events?</summary><p>Yes. Message us your flavors, quantity and date at least one day ahead, and we will send a quote.</p></details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <h2 id="contactTitle">Contact and customer support</h2>
+        <p class="section-note">Questions about an order, a flavor or a delivery? Message us. Messenger is the fastest way.</p>
+        <div class="contact-grid">
+          <a class="contact-card" id="cMessenger" href="#" target="_blank" rel="noopener"><h3>Messenger</h3><p>Chat with us and place your order</p></a>
+          <a class="contact-card" id="cPhone" href="#"><h3>Call or text</h3><p data-shop="phone"></p></a>
+          <a class="contact-card" id="cEmail" href="#"><h3>Email</h3><p data-shop="email"></p></a>
+          <div class="contact-card static"><h3>Visit</h3><p data-shop="address"></p><p class="small" data-shop="hours"></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>
+        <strong>Gharam Balls Corner</strong>
+        <p>Little bites. Big happiness.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#menu">Menu</a>
+        <a href="#how">How to order</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="linklike" data-open="privacy">Privacy policy</button>
+        <button type="button" class="linklike" data-open="terms">Terms and conditions</button>
+      </nav>
+      <p class="small">© <span id="year"></span> Gharam Balls Corner. Built as a class project in Marketing Management.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <dialog id="cartDialog" class="drawer" aria-labelledby="cartTitle">
+    <div class="drawer-head">
+      <h2 id="cartTitle">Your cart</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartBody" class="drawer-body"></div>
+    <div class="drawer-foot" id="cartFoot">
+      <div class="row total"><span>Subtotal</span><strong id="cartSubtotal">₱0</strong></div>
+      <p class="small">Delivery fee, if any, is confirmed on Messenger.</p>
+      <button type="button" class="btn btn-primary block" id="checkoutBtn">Checkout</button>
+    </div>
+  </dialog>
+
+  <!-- CHECKOUT -->
+  <dialog id="checkoutDialog" class="modal" aria-labelledby="coTitle">
+    <form id="checkoutForm" novalidate>
+      <div class="drawer-head">
+        <h2 id="coTitle">Checkout</h2>
+        <button type="button" class="icon-btn" data-close aria-label="Close checkout">✕</button>
+      </div>
+      <div class="modal-body">
+        <label>Full name
+          <input name="name" type="text" autocomplete="name" required>
+          <span class="err" data-err="name"></span>
+        </label>
+        <label>Mobile number
+          <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09XX XXX XXXX" required>
+          <span class="err" data-err="phone"></span>
+        </label>
+        <fieldset>
+          <legend>Pick-up or delivery</legend>
+          <label class="radio"><input type="radio" name="method" value="Pick-up" checked> Pick-up</label>
+          <label class="radio"><input type="radio" name="method" value="Delivery"> Delivery</label>
+        </fieldset>
+        <label id="addrWrap" hidden>Delivery address
+          <textarea name="address" rows="2" autocomplete="street-address" placeholder="House no., street, barangay, landmark"></textarea>
+          <span class="err" data-err="address"></span>
+        </label>
+        <label>Preferred date and time <span class="opt">(optional)</span>
+          <input name="when" type="datetime-local">
+        </label>
+        <fieldset>
+          <legend>Payment</legend>
+          <label class="radio"><input type="radio" name="payment" value="Cash" checked> Cash on pick-up or delivery</label>
+          <label class="radio"><input type="radio" name="payment" value="GCash"> GCash</label>
+          <p class="small" id="gcashNote" hidden></p>
+        </fieldset>
+        <label>Notes <span class="opt">(optional)</span>
+          <textarea name="notes" rows="2" placeholder="Mixed flavors, allergies, gift message…"></textarea>
+        </label>
+        <div class="summary" id="coSummary"></div>
+      </div>
+      <div class="drawer-foot">
+        <button type="submit" class="btn btn-primary block">Place order</button>
+        <p class="small">Next, you will send the order to us on Messenger so we can confirm it.</p>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- CONFIRMATION -->
+  <dialog id="doneDialog" class="modal" aria-labelledby="doneTitle">
+    <div class="drawer-head">
+      <h2 id="doneTitle">Order ready to send</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <p>Your order number is <strong id="orderNo"></strong>. <strong>It is not confirmed yet.</strong> Send it to us on Messenger and we will reply with the final total and time.</p>
+      <pre class="order-text" id="orderText"></pre>
+      <div class="stack">
+        <button type="button" class="btn btn-primary block" id="sendMessenger">Copy order and open Messenger</button>
+        <button type="button" class="btn btn-ghost block" id="copyOrder">Copy order only</button>
+        <a class="btn btn-ghost block" id="sendSms" href="#">Send by text message</a>
+      </div>
+      <p class="small" id="copyStatus" role="status"></p>
+    </div>
+  </dialog>
+
+  <!-- PRIVACY -->
+  <dialog id="privacyDialog" class="modal doc" aria-labelledby="privTitle">
+    <div class="drawer-head"><h2 id="privTitle">Privacy policy</h2><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body prose">
+      <p><em>Last updated: November 2026</em></p>
+      <p>Gharam Balls Corner respects your privacy and follows the Data Privacy Act of 2012 (Republic Act No. 10173) of the Philippines.</p>
+      <h3>What we collect</h3>
+      <p>Only what you type at checkout: your name, mobile number, delivery address (for delivery), preferred date and time, payment method, and notes.</p>
+      <h3>How we use it</h3>
+      <p>We use your details only to prepare, confirm and deliver your order and to answer your questions. We do not sell or share your details with other companies.</p>
+      <h3>Where it is stored</h3>
+      <p>This website does not keep your details on a server. Your cart and last order are saved in your own browser on your device. Your order reaches us only when you send it to us on Messenger, text message or email. Messenger is run by Meta and follows its own privacy policy.</p>
+      <h3>Your rights</h3>
+      <p>You may ask us to see, correct or delete the order details you sent us. Message us on Messenger or use the contact details on this page. You can clear the saved cart any time by clearing your browser data.</p>
+      <h3>Changes</h3>
+      <p>We may update this policy and will change the date above when we do.</p>
+    </div>
+  </dialog>
+
+  <!-- TERMS -->
+  <dialog id="termsDialog" class="modal doc" aria-labelledby="termsTitle">
+    <div class="drawer-head"><h2 id="termsTitle">Terms and conditions</h2><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body prose">
+      <p><em>Last updated: November 2026</em></p>
+      <h3>Orders</h3>
+      <p>An order is confirmed only after we reply on Messenger with the final total and time. We may decline an order if an item is sold out or the address is outside our delivery area.</p>
+      <h3>Prices and payment</h3>
+      <p>Prices are in Philippine pesos (₱) and may change. You can pay cash on pick-up or delivery, or by GCash. For GCash, send us your payment screenshot.</p>
+      <h3>Delivery and pick-up</h3>
+      <p>We deliver within <span data-shop="areas"></span>. A delivery fee may apply and is confirmed before you pay. Please be available at the time we agree on.</p>
+      <h3>Changes and cancellations</h3>
+      <p>Because our gharam balls are made fresh, please tell us as early as possible if you want to change or cancel. We may not be able to cancel an order that is already prepared.</p>
+      <h3>Product care</h3>
+      <p>Our products are food made by hand. Tell us about any food allergy before you order. Keep gharam balls in a cool place or in the refrigerator and eat them soon for the best taste.</p>
+      <h3>Problems with your order</h3>
+      <p>If something is wrong with your order, message us on the same day so we can make it right.</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
